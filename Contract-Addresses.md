@@ -6,6 +6,7 @@
 # Testnet Addresses
 
 Balanced Sejong Testnet address with continuous rewards update:
+
 Testnet UI: https://test.balanced.network
 
 {"governance":"cx541e2e8b9673e736b727e3f6313ada687539f50f","baln":"cx303470dbc10e5b4ab8831a61dbe00f75db10c38b","bnUSD":"cx5838cb516d6156a060f90e9a3de92381331ff024","bwt":"cx68b822ae2acc76e9ec6143a8afbeb79e50a26e8f","daofund":"cxb67b8445b679c32fa0f95278f9263674a2bdcc1f","dex":"cx648a6d9c5f231f6b86c0caa9cc9eff8bd6040999","dividends":"cx5f123b9a221882d92c508a7eaf0c66bb11e1c216","feehandler":"cx6c8f668de7ec23fffc1afc14f130e244cee773f5","loans":"cxc5e1eae2f3560f266ea35fe34b1a39db9c99cc69","oracle":"cx900e2d17c38903a340a0181523fa2f720af9a798","rebalancing":"cxaa6f520b655d5fb2d43feae45e83d093c88f58f6","reserve":"cxf07d3baf2eecdad496468b1047f68bb90036136c","rewards":"cxdbbd4deb3e46d3dff280406d2c795cdfcd1ebcfd","router":"cxf9e996d3ab20b83ed6bacb28ebf157c484c4b695","sicx":"cx70806fdfa274fe12ab61f1f98c5a7a1409a0c108","stakedLp":"cx0c3848f0fbb714fcb104e909e3fc1250b8cf9e7f","staking":"cxfbf525229307669cbf8be7faddbe48c96fb52209"}
