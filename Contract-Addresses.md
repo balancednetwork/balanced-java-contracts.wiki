@@ -1,6 +1,6 @@
 # Mainnet Addresses
 
-* {"governance":"cx44250a12074799e26fdeee75648ae47e2cc84219",
+* "governance":"cx44250a12074799e26fdeee75648ae47e2cc84219",
 * "baln":"cxf61cd5a45dc9f91c15aa65831a30a90d59a09619",
 * "bnUSD":"cx88fd7df7ddff82f7cc735c871dc519838cb235bb",
 * "bwt":"cxcfe9d1f83fa871e903008471cca786662437e58d",
@@ -15,7 +15,7 @@
 * "rewards":"cx10d59e8103ab44635190bd4139dbfd682fa2d07e",
 * "router":"cx21e94c08c03daee80c25d8ee3ea22a20786ec231",
 * "sicx":"cx2609b924e33ef00b648a409245c7ea394c467824",
-* "staking":"cx43e2eec79eb76293c298f2b17aec06097be606e0"}
+* "staking":"cx43e2eec79eb76293c298f2b17aec06097be606e0"
 
 
 # Testnet Addresses
@@ -24,7 +24,7 @@ Balanced Sejong Testnet address with continuous rewards update:
 
 Testnet UI: https://test.balanced.network
 
-* {"governance":"cx541e2e8b9673e736b727e3f6313ada687539f50f",
+* "governance":"cx541e2e8b9673e736b727e3f6313ada687539f50f",
 * "baln":"cx303470dbc10e5b4ab8831a61dbe00f75db10c38b",
 * "bnUSD":"cx5838cb516d6156a060f90e9a3de92381331ff024",
 * "bwt":"cx68b822ae2acc76e9ec6143a8afbeb79e50a26e8f",
@@ -40,4 +40,4 @@ Testnet UI: https://test.balanced.network
 * "router":"cxf9e996d3ab20b83ed6bacb28ebf157c484c4b695",
 * "sicx":"cx70806fdfa274fe12ab61f1f98c5a7a1409a0c108",
 * "stakedLp":"cx0c3848f0fbb714fcb104e909e3fc1250b8cf9e7f",
-* "staking":"cxfbf525229307669cbf8be7faddbe48c96fb52209"}
+* "staking":"cxfbf525229307669cbf8be7faddbe48c96fb52209"
