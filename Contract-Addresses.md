@@ -42,4 +42,6 @@ Testnet UI: https://test.balanced.network
 * "router":"cxf9e996d3ab20b83ed6bacb28ebf157c484c4b695",
 * "sicx":"cx70806fdfa274fe12ab61f1f98c5a7a1409a0c108",
 * "stakedLp":"cx0c3848f0fbb714fcb104e909e3fc1250b8cf9e7f",
-* "staking":"cxfbf525229307669cbf8be7faddbe48c96fb52209"
+* "staking":"cxfbf525229307669cbf8be7faddbe48c96fb52209",
+* "USDS": "cxc0dbb2eb24719f8355a7ec3c1aaa93826669ab8e",
+* "IUSDC": "cx599d58885e5b1736c934fca7e53e04c797ab05be"
