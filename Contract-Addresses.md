@@ -66,4 +66,6 @@ Balanced Berlin Testnet contracts:
 * "bnXLM": "cx344fa2f88dd114a6d78ed1712323ffef893d1fa7",
 * "bnDOGE": "cx69af224ab2b90871bb34afe4b1e30fb8b02cd94c",
 * "baln": "cx9eefbe346b17328e2265573f6e166f6bc4a13cc4",
-* "bwt": "cxb81776403a0d66343b168eb2cbf56db967aa97f3"
+* "bwt": "cxb81776403a0d66343b168eb2cbf56db967aa97f3",
+* "USDS": "cx91a9327ca44e78983e143b1cfb18e8024a1f31d9",
+* "iUSDC": "cx538a925f49427d4f1078aed638c8cb525071fc68"
