@@ -45,3 +45,25 @@ Testnet UI: https://test.balanced.network
 * "staking":"cxfbf525229307669cbf8be7faddbe48c96fb52209",
 * "USDS": "cxc0dbb2eb24719f8355a7ec3c1aaa93826669ab8e",
 * "IUSDC": "cx599d58885e5b1736c934fca7e53e04c797ab05be"
+
+
+Balanced Berlin Testnet contracts:
+ 
+* "loans": "cx7937a64b32be882dafc83d42078668d31fa5920f",
+* "staking": "cx506d21dbcf8b180560e7f8ba104c18983696bd55",
+* "dividends":"cx238de0dea868ea6d82fac78802705ac0338b753a",
+* "reserve":"cx7fc7a4c631329f1959de0070c81e9477eb465d19",
+* "daofund": "cx6990b9e2febc4a17b954e8b10caef1b9464c34f4",
+* "rewards": "cx46aff4379970ffeb5d5889e59fb306cc41a4e75a",
+* "dex": "cx4d3b86709c387dec2927158c0377ecabe002f503",
+* "rebalancing":"cx1d9b9f4892d15d84328b94f036916c7abff445b9",
+* "governance":"cxf42e1bc5d514d988818c8d17a8a7597bebe4b025",
+* "oracle": "cx000298bbb8c7cff67bd7e2afa1f90fc04321db23",
+* "router": "cx00fe628e3a1a8d59c0a5aacf476d96c9e4917f9a",
+* "feehandler": "cx5dfdc2de98f028c1fc5bf8af5110ff5a7b0a6db6",
+* "sicx": "cxdd89d7a425b8f0b6448a8c80136727c517e64033",
+* "bnUSD": "cx1cd2da25f9942fda5144e139bbda3e5108d3c083",
+* "bnXLM": "cx344fa2f88dd114a6d78ed1712323ffef893d1fa7",
+* "bnDOGE": "cx69af224ab2b90871bb34afe4b1e30fb8b02cd94c",
+* "baln": "cx9eefbe346b17328e2265573f6e166f6bc4a13cc4",
+* "bwt": "cxb81776403a0d66343b168eb2cbf56db967aa97f3"
