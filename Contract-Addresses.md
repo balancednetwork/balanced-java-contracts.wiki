@@ -69,4 +69,5 @@ Balanced Berlin Testnet contracts:
 * "bwt": "cxb81776403a0d66343b168eb2cbf56db967aa97f3",
 * "USDS": "cx91a9327ca44e78983e143b1cfb18e8024a1f31d9",
 * "iUSDC": "cx538a925f49427d4f1078aed638c8cb525071fc68",
+* "OMM": "cx1359af0b9bbaf266fe0b3d7adc281c75b69fed5e",
 * "multicall": "cx94a9a5750182d117a82a866e78ce7c75856c1edb"
