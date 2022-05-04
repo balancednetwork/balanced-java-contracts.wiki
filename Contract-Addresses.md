@@ -16,7 +16,8 @@
 * "rewards":"cx10d59e8103ab44635190bd4139dbfd682fa2d07e",
 * "router":"cx21e94c08c03daee80c25d8ee3ea22a20786ec231",
 * "sicx":"cx2609b924e33ef00b648a409245c7ea394c467824",
-* "staking":"cx43e2eec79eb76293c298f2b17aec06097be606e0"
+* "staking":"cx43e2eec79eb76293c298f2b17aec06097be606e0",
+* "multicall":"cxa4aa9185e23558cff990f494c1fd2845f6cbf741"
 
 
 # Testnet Addresses
