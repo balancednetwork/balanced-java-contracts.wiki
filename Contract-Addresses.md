@@ -9,6 +9,7 @@
 * "disbursement":"cxe3905591929d17fc8496ae28ee3b9c144579228e",
 * "dividends":"cx203d9cd2a669be67177e997b8948ce2c35caffae",
 * "feehandler":"cx5faae53c4dbd1fbe4a2eb4aab6565030f10da5c6",
+* "stability":"cxa09dbb60dcb62fffbd232b6eae132d730a2aafa6",
 * "loans":"cx66d4d90f5f113eba575bf793570135f9b10cece1",
 * "oracle":"cxe647e0af68a4661566f5e9861ad4ac854de808a2",
 * "rebalancing":"cx40d59439571299bca40362db2a7d8cae5b0b30b0",
