@@ -46,7 +46,8 @@ Testnet UI: https://test.balanced.network
 * "staking":"cxfbf525229307669cbf8be7faddbe48c96fb52209",
 * "OMM": "cxb94c0da9a8e650cc09b2f6b1bbfaa957ab47ec4c",
 * "USDS": "cxc0dbb2eb24719f8355a7ec3c1aaa93826669ab8e",
-* "IUSDC": "cx599d58885e5b1736c934fca7e53e04c797ab05be"
+* "IUSDC": "cx599d58885e5b1736c934fca7e53e04c797ab05be",
+* "Stability": "cx342c69da9d8ac099f10fc4eb226ae0de54d8097f"
 
 
 Balanced Berlin Testnet contracts:
