@@ -62,7 +62,7 @@ Balanced Berlin Testnet contracts:
 * "dex": "cx4d3b86709c387dec2927158c0377ecabe002f503",
 * "rebalancing":"cx1d9b9f4892d15d84328b94f036916c7abff445b9",
 * "governance":"cxf42e1bc5d514d988818c8d17a8a7597bebe4b025",
-* "oracle": "cx000298bbb8c7cff67bd7e2afa1f90fc04321db23",
+* "oracle": "cxd9f4ee69b15ae0fbb8cd95b183f420ca54ef0e5c",
 * "router": "cx00fe628e3a1a8d59c0a5aacf476d96c9e4917f9a",
 * "feehandler": "cx5dfdc2de98f028c1fc5bf8af5110ff5a7b0a6db6",
 * "sicx": "cxdd89d7a425b8f0b6448a8c80136727c517e64033",
