@@ -76,3 +76,4 @@ Balanced Berlin Testnet contracts:
 * "iUSDC": "cx538a925f49427d4f1078aed638c8cb525071fc68",
 * "OMM": "cx1359af0b9bbaf266fe0b3d7adc281c75b69fed5e",
 * "multicall": "cx94a9a5750182d117a82a866e78ce7c75856c1edb"
+* "stakedLp": "cx8ac7b22d1eea06bffb3786a7d4ce7c0c8ea9e525"
