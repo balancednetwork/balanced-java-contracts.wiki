@@ -72,8 +72,8 @@ Balanced Berlin Testnet contracts:
 * "bnDOGE": "cx69af224ab2b90871bb34afe4b1e30fb8b02cd94c",
 * "baln": "cx9eefbe346b17328e2265573f6e166f6bc4a13cc4",
 * "bwt": "cxb81776403a0d66343b168eb2cbf56db967aa97f3",
-* "USDS": "cx91a9327ca44e78983e143b1cfb18e8024a1f31d9",
-* "iUSDC": "cx538a925f49427d4f1078aed638c8cb525071fc68",
-* "OMM": "cx1359af0b9bbaf266fe0b3d7adc281c75b69fed5e",
+* "USDS": "cx27c2ae3922b2571ea307d32c7d1f04496a155b1b",
+* "iUSDC": "cxc8cf8e868f29c2fdd8f116a7b814f2fbd2b10644",
+* "OMM": "cxad484df3da1784f467aa111d00f41fd7bc394ffa",
 * "multicall": "cx94a9a5750182d117a82a866e78ce7c75856c1edb"
 * "stakedLp": "cx8ac7b22d1eea06bffb3786a7d4ce7c0c8ea9e525"
