@@ -18,8 +18,9 @@
 * "router":"cx21e94c08c03daee80c25d8ee3ea22a20786ec231",
 * "sicx":"cx2609b924e33ef00b648a409245c7ea394c467824",
 * "staking":"cx43e2eec79eb76293c298f2b17aec06097be606e0",
-* "multicall":"cxa4aa9185e23558cff990f494c1fd2845f6cbf741"
-* "stakedlp": "cx8dc674ce709c518bf1a6058a2722a59f94b6fb7f"
+* "multicall":"cxa4aa9185e23558cff990f494c1fd2845f6cbf741",
+* "stakedlp": "cx8dc674ce709c518bf1a6058a2722a59f94b6fb7f",
+* "balancedOracle": "cx133c6015bb29f692b12e71c1792fddf8f7014652"
 
 
 # Testnet Addresses
