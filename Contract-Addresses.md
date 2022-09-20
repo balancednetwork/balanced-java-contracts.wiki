@@ -78,3 +78,4 @@ Balanced Berlin Testnet contracts:
 * "OMM": "cx0fa7815de5b2be6e51dc52caa0dc556012ae0f98",
 * "multicall": "cx94a9a5750182d117a82a866e78ce7c75856c1edb"
 * "stakedLp": "cx8ac7b22d1eea06bffb3786a7d4ce7c0c8ea9e525"
+* "bBaln": "cx63d5d4a710d83afa29fa15e528fb5379638e848f"
