@@ -80,3 +80,28 @@ Balanced Berlin Testnet contracts:
 * "stakedLp": "cx8ac7b22d1eea06bffb3786a7d4ce7c0c8ea9e525",
 * "bBaln": "cx63d5d4a710d83afa29fa15e528fb5379638e848f",
 * "bribing" : "cx0df2381fa5fc7aefac0f3abcd0118081a3c5b81c"
+
+
+Balanced Lisbon Testnet Contracts:
+
+* "oracle": "cx64579795c48a8b1403e892dcbbdda9e414ed3dc3",
+* "multicall": "cxfe61a2d95ebf477824d2b66a86736bcf4c3f6f65",
+* "governance": "cxdb3d3e2717d4896b336874015a4b23871e62fb6b",
+* "baln": "cxc3c552054ba6823107b56086134c2afc26ab1dfa",
+* "bnUSD": "cx87f7f8ceaa054d46ba7343a2ecd21208e12913c6",
+* "worker_token": "cxd3c090fdf1cd2882730961491188527da5fee806",
+* "daofund": "cx416a9ffc1cf126aca198d940f2065bfd27fe6adc",
+* "dex": "cx7a90ed2f781876534cf1a04be34e4af026483de4",
+* "disbursement": "cx224192f83983a7d09e2dbe2e59aaacaef5a79484",
+* "dividends": "cx211fe0f9c23f444b4e9757785b53c61da79c0e80",
+* "feehandler": "cxf19dfddfb2050a2424a8f9a799255c09271b5e08",
+* "loans": "cx87e73719307199fa01426d0feff528d6f3fbfe07",
+* "rebalancing": "cx6d673012fbc854f6915f7a2ca34b404695336e9a",
+* "reserve": "cxdf703b8dfe39ea65509707d8c8b411b114c6da7e",
+* "rewards": "cx0e6c153fd2af98c74453563427694168b214a53f",
+* "router": "cx2576925d931f3be8ff195914c10a87da2094c5e5",
+* "stakedLp": "cx0e04a92802d171a8d9f318f6568af47d68dba902",
+* "balancedoracle": "cxeda795dcd69fe3d2e6c88a6473cdfe5532a3393e",
+* "stability": "cx7d26fd58b5f2af3a784030f3cbeb2e7e4d57fc3d",
+* "staking": "cx442b5db251e4f27371cc5b8479a4672c0e6ae32d",
+* "sicx": "cx2d013cb55781fb54b81d629aa4b611be2daec564"
