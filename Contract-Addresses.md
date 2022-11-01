@@ -85,7 +85,7 @@ Balanced Berlin Testnet contracts:
 
 Balanced Lisbon Testnet Contracts:
 
-* "oracle": "cx64579795c48a8b1403e892dcbbdda9e414ed3dc3",
+* "oracle": "cx03018fc77ee8862c25f1656161f8a6dbe53620d3",
 * "multicall": "cxfe61a2d95ebf477824d2b66a86736bcf4c3f6f65",
 * "governance": "cxdb3d3e2717d4896b336874015a4b23871e62fb6b",
 * "baln": "cxc3c552054ba6823107b56086134c2afc26ab1dfa",
@@ -105,4 +105,5 @@ Balanced Lisbon Testnet Contracts:
 * "balancedoracle": "cxeda795dcd69fe3d2e6c88a6473cdfe5532a3393e",
 * "stability": "cx7d26fd58b5f2af3a784030f3cbeb2e7e4d57fc3d",
 * "staking": "cx442b5db251e4f27371cc5b8479a4672c0e6ae32d",
-* "sicx": "cx2d013cb55781fb54b81d629aa4b611be2daec564"
+* "sicx": "cx2d013cb55781fb54b81d629aa4b611be2daec564",
+* "bBaln": "cxb0cafb790fb312e40d8c5ac88e15b15d46aad222"
