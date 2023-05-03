@@ -21,7 +21,7 @@
 * "multicall":"cxa4aa9185e23558cff990f494c1fd2845f6cbf741",
 * "stakedlp": "cx8dc674ce709c518bf1a6058a2722a59f94b6fb7f",
 * "balancedOracle": "cx133c6015bb29f692b12e71c1792fddf8f7014652",
-* "Boosted Baln": "cxe0252e6c1fe4040412811d83d13979e335287e45"
+* "Boosted Baln": "cxe0252e6c1fe4040412811d83d13979e335287e45",
 * "Bribing" - "cx28497aef34ec44ad2be9249daddfbe34b54f309a"
 
 
