@@ -26,63 +26,7 @@
 
 
 # Testnet Addresses
-
-Balanced Sejong Testnet address with continuous rewards update:
-
 Testnet UI: https://test.balanced.network
-
-* "governance":"cx541e2e8b9673e736b727e3f6313ada687539f50f",
-* "baln":"cx303470dbc10e5b4ab8831a61dbe00f75db10c38b",
-* "bnUSD":"cx5838cb516d6156a060f90e9a3de92381331ff024",
-* "bwt":"cx68b822ae2acc76e9ec6143a8afbeb79e50a26e8f",
-* "daofund":"cxb67b8445b679c32fa0f95278f9263674a2bdcc1f",
-* "dex":"cx648a6d9c5f231f6b86c0caa9cc9eff8bd6040999",
-* "disbursement":"cx3ddc7e3599d270cfa65cc933e1a3487f11f6b6f6",
-* "dividends":"cx5f123b9a221882d92c508a7eaf0c66bb11e1c216",
-* "feehandler":"cx6c8f668de7ec23fffc1afc14f130e244cee773f5",
-* "loans":"cxc5e1eae2f3560f266ea35fe34b1a39db9c99cc69",
-* "oracle":"cx900e2d17c38903a340a0181523fa2f720af9a798",
-* "rebalancing":"cxaa6f520b655d5fb2d43feae45e83d093c88f58f6",
-* "reserve":"cxf07d3baf2eecdad496468b1047f68bb90036136c",
-* "rewards":"cxdbbd4deb3e46d3dff280406d2c795cdfcd1ebcfd",
-* "router":"cxf9e996d3ab20b83ed6bacb28ebf157c484c4b695",
-* "sicx":"cx70806fdfa274fe12ab61f1f98c5a7a1409a0c108",
-* "stakedLp":"cx0c3848f0fbb714fcb104e909e3fc1250b8cf9e7f",
-* "staking":"cxfbf525229307669cbf8be7faddbe48c96fb52209",
-* "OMM": "cxb94c0da9a8e650cc09b2f6b1bbfaa957ab47ec4c",
-* "USDS": "cxc0dbb2eb24719f8355a7ec3c1aaa93826669ab8e",
-* "IUSDC": "cx599d58885e5b1736c934fca7e53e04c797ab05be",
-* "Stability": "cx342c69da9d8ac099f10fc4eb226ae0de54d8097f"
-
-
-Balanced Berlin Testnet contracts:
- 
-* "loans": "cx7937a64b32be882dafc83d42078668d31fa5920f",
-* "staking": "cx506d21dbcf8b180560e7f8ba104c18983696bd55",
-* "dividends":"cx238de0dea868ea6d82fac78802705ac0338b753a",
-* "reserve":"cx7fc7a4c631329f1959de0070c81e9477eb465d19",
-* "daofund": "cx6990b9e2febc4a17b954e8b10caef1b9464c34f4",
-* "rewards": "cx46aff4379970ffeb5d5889e59fb306cc41a4e75a",
-* "dex": "cx4d3b86709c387dec2927158c0377ecabe002f503",
-* "rebalancing":"cx1d9b9f4892d15d84328b94f036916c7abff445b9",
-* "governance":"cxf42e1bc5d514d988818c8d17a8a7597bebe4b025",
-* "oracle": "cx18f2bc4510f827b0aa9acfe5298d039271e0bb73",
-* "router": "cx00fe628e3a1a8d59c0a5aacf476d96c9e4917f9a",
-* "feehandler": "cx5dfdc2de98f028c1fc5bf8af5110ff5a7b0a6db6",
-* "sicx": "cxdd89d7a425b8f0b6448a8c80136727c517e64033",
-* "bnUSD": "cx1cd2da25f9942fda5144e139bbda3e5108d3c083",
-* "bnXLM": "cx344fa2f88dd114a6d78ed1712323ffef893d1fa7",
-* "bnDOGE": "cx69af224ab2b90871bb34afe4b1e30fb8b02cd94c",
-* "baln": "cx9eefbe346b17328e2265573f6e166f6bc4a13cc4",
-* "bwt": "cxb81776403a0d66343b168eb2cbf56db967aa97f3",
-* "USDS": "cx91a9327ca44e78983e143b1cfb18e8024a1f31d9",
-* "iUSDC": "cx538a925f49427d4f1078aed638c8cb525071fc68",
-* "OMM": "cx0fa7815de5b2be6e51dc52caa0dc556012ae0f98",
-* "multicall": "cx94a9a5750182d117a82a866e78ce7c75856c1edb",
-* "stakedLp": "cx8ac7b22d1eea06bffb3786a7d4ce7c0c8ea9e525",
-* "bBaln": "cx63d5d4a710d83afa29fa15e528fb5379638e848f",
-* "bribing" : "cx0df2381fa5fc7aefac0f3abcd0118081a3c5b81c"
-
 
 Balanced Lisbon Testnet Contracts:
 
@@ -108,3 +52,10 @@ Balanced Lisbon Testnet Contracts:
 * "staking": "cx442b5db251e4f27371cc5b8479a4672c0e6ae32d",
 * "sicx": "cx2d013cb55781fb54b81d629aa4b611be2daec564",
 * "bBaln": "cxb0cafb790fb312e40d8c5ac88e15b15d46aad222"
+* "Asset Manager": cxe9d69372f6233673a6ebe07862e12af4c2dca632
+* "XCall Manager": cx5040180f7b0cd742658cb9050a289eca03083b70
+* "XCall": cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83
+* "sARCH": cx1f94585b61e47db9d5e036307f96a3251a0486a1
+Archway constantine:
+* "Asset Manager": archway18kf5sjwk4z007ulz8lhgsjjk860rup0n65a84nkys08s522gt5yqwdasmr
+* "bnUSD" archway1jdrv0k2jzxztt8jllgjg335a0axn2aezc9gf9khx4xr0g65dzfvsak5h7m
