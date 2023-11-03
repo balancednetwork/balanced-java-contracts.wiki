@@ -51,11 +51,11 @@ Balanced Lisbon Testnet Contracts:
 * "stability": "cx7d26fd58b5f2af3a784030f3cbeb2e7e4d57fc3d",
 * "staking": "cx442b5db251e4f27371cc5b8479a4672c0e6ae32d",
 * "sicx": "cx2d013cb55781fb54b81d629aa4b611be2daec564",
-* "bBaln": "cxb0cafb790fb312e40d8c5ac88e15b15d46aad222"
-* "Asset Manager": cxe9d69372f6233673a6ebe07862e12af4c2dca632
-* "XCall Manager": cx5040180f7b0cd742658cb9050a289eca03083b70
-* "XCall": cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83
-* "sARCH": cx1f94585b61e47db9d5e036307f96a3251a0486a1
+* "bBaln": "cxb0cafb790fb312e40d8c5ac88e15b15d46aad222",
+* "Asset Manager": "cxe9d69372f6233673a6ebe07862e12af4c2dca632",
+* "XCall Manager": "cx5040180f7b0cd742658cb9050a289eca03083b70",
+* "XCall": "cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83",
+* "sARCH": "cx1f94585b61e47db9d5e036307f96a3251a0486a1",
 
 Archway constantine:
 * "Asset Manager": archway18kf5sjwk4z007ulz8lhgsjjk860rup0n65a84nkys08s522gt5yqwdasmr
