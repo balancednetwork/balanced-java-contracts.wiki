@@ -56,6 +56,7 @@ Balanced Lisbon Testnet Contracts:
 * "XCall Manager": cx5040180f7b0cd742658cb9050a289eca03083b70
 * "XCall": cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83
 * "sARCH": cx1f94585b61e47db9d5e036307f96a3251a0486a1
+
 Archway constantine:
 * "Asset Manager": archway18kf5sjwk4z007ulz8lhgsjjk860rup0n65a84nkys08s522gt5yqwdasmr
 * "bnUSD" archway1jdrv0k2jzxztt8jllgjg335a0axn2aezc9gf9khx4xr0g65dzfvsak5h7m
