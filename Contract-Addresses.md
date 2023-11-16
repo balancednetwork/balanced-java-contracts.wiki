@@ -60,3 +60,26 @@ Balanced Lisbon Testnet Contracts:
 Archway constantine:
 * "Asset Manager": archway18kf5sjwk4z007ulz8lhgsjjk860rup0n65a84nkys08s522gt5yqwdasmr
 * "bnUSD" archway1jdrv0k2jzxztt8jllgjg335a0axn2aezc9gf9khx4xr0g65dzfvsak5h7m
+
+# Berlin testnet
+"Balance Token": "cx026a11686efc8f52243415adb217ec9a1bc50433",
+"Balanced Asset Manager": "cx957ee1fe04ced630f8e5d78ca74610cd55fc419d",
+"Balanced DAOfund": "cx6089e7ec850154c7d0d987d4020e242881de4fd1",
+"Balanced DEX": "cx9044771dad80611ee747ffce21949dc3f33f0948",
+"Balanced Dividends": "cxaa5119be1f73806015cd83dbd8c3fb0c0ac409de",
+"Balanced Dollar": "cxd06f80e28e989a67e297799ab1fb501cdddc2b4d",
+"Balanced FeeHandler": "cx2ed63dab73494be7814c1b0d47044656d493a77d",
+"Balanced Loans": "cx501cce20fc5d5a0e322d5a600a9903f3f4832d43",
+"Balanced Oracle": "cx2dc21a1b7f602d49bfe64a49970fe02153ddf487",
+"Balanced Peg Stability": "cx71e3b1b52b9feb2fe96f99b02b4b32cc86879490",
+"Balanced Rebalancing": "cxa1d59c77d22b0fd550ebe3c0fb123e86fd888b05",
+"Balanced Reserve Fund": "cxb79b3fac6c9dcc014cb434be46edeb9ae8cf9640",
+"Balanced Rewards": "cxe6a949af5f13ef58cf5657fa5c8d4cc28cb790c7",
+"Balanced Router": "cxfcfb55f5b9c066b107c4a16cb2ea3d9c7ca97f30",
+"Balanced StakedLP": "cxf685f3cfebbeedece3d0b846fe2a670aca932737",
+"Balanced Worker Token": "cx7186c15188051e43dc16bdc7c3e2588443df6772",
+"Band Oracle": "cx80752674c216c209264abc331cd08e1a64eb7c57",
+"Boosted Baln": "cx1d4041551759c48f5679e535ba9b83e4669ba6e9",
+"Native XCall": "cxc03ff5cbe2e0927774f5b0b9e73f331840cc0b8b",
+"Staked ICX": "cxb7d63658e3375f701af9d420ea351d0736760634",
+"Staked ICX Manager": "cxe41e5f42b982eb88f80381ae776d1aac09b74885"
