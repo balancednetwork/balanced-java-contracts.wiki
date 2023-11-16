@@ -62,6 +62,7 @@ Archway constantine:
 * "bnUSD" archway1jdrv0k2jzxztt8jllgjg335a0axn2aezc9gf9khx4xr0g65dzfvsak5h7m
 
 # Berlin testnet
+
 "Balance Token": "cx026a11686efc8f52243415adb217ec9a1bc50433",
 "Balanced Asset Manager": "cx957ee1fe04ced630f8e5d78ca74610cd55fc419d",
 "Balanced DAOfund": "cx6089e7ec850154c7d0d987d4020e242881de4fd1",
