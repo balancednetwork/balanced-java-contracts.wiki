@@ -89,3 +89,4 @@ Injective:
 * "Asset Manager": "inj1pz930arxklmtmeh5gz8et5q4p0ergn6wm9kfhk"
 * "XCall manager": "inj1nd4yu9gc87vhcqclw47evs3syh0pkj6lxhhwkh"
 * "bnUSD": "inj1rl4fwafjpt8vu9phfs9y5yufh4ud737v30nz0m"
+* "staked Inj": inj1g8588zas47n9cf9cdh6sr0klp7qc96wyzmgpl4 https://app.hydroprotocol.finance/lsd
