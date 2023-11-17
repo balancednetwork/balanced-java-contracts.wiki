@@ -86,6 +86,6 @@ Archway constantine:
 * "Balanced XCall Manager": "cx84488554824ebad1aa9c6a6c5881b5e49ad2c27c"
 
 Injective:
-* "Asset Manager": "inj1ye4te7amuusp9632d9tlxq46ascss774u8mcvw"
+* "Asset Manager": "inj1pz930arxklmtmeh5gz8et5q4p0ergn6wm9kfhk"
 * "XCall manager": "inj1nd4yu9gc87vhcqclw47evs3syh0pkj6lxhhwkh"
 * "bnUSD": "inj1rl4fwafjpt8vu9phfs9y5yufh4ud737v30nz0m"
