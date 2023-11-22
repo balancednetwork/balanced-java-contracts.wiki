@@ -60,6 +60,9 @@ Balanced Lisbon Testnet Contracts:
 Archway constantine:
 * "Asset Manager": archway18kf5sjwk4z007ulz8lhgsjjk860rup0n65a84nkys08s522gt5yqwdasmr
 * "bnUSD" archway1jdrv0k2jzxztt8jllgjg335a0axn2aezc9gf9khx4xr0g65dzfvsak5h7m
+BSC testnet:
+* "xCall Manager": 0x0d85A1B9f7982091A5C8bD56Af81fB4d2f0D50d5
+* "Asset Manager": 0x82E46886e1302Ed73dB89CA8A9ea8a4a18dC8c77
 
 # Berlin testnet
 * "Balance Token": "cx026a11686efc8f52243415adb217ec9a1bc50433",
