@@ -66,6 +66,10 @@ BSC testnet:
 * "xCall Manager": 0x0d85A1B9f7982091A5C8bD56Af81fB4d2f0D50d5
 * "Asset Manager": 0x82E46886e1302Ed73dB89CA8A9ea8a4a18dC8c77
 
+Havah Altair
+* "xCall Manager": cx517ff4ae7f570e072a5341b369db44b7bb84ac18
+* "Asset Manager": cxd11daaa5c731f5e178c2ac736aa97ed771e35cd1
+
 # Berlin testnet
 * "Balance Token": "cx026a11686efc8f52243415adb217ec9a1bc50433",
 * "Balanced Asset Manager": "cx957ee1fe04ced630f8e5d78ca74610cd55fc419d",
