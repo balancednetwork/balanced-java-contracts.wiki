@@ -61,14 +61,17 @@ Balanced Lisbon Testnet Contracts:
 Archway constantine:
 * "Asset Manager": archway18kf5sjwk4z007ulz8lhgsjjk860rup0n65a84nkys08s522gt5yqwdasmr
 * "bnUSD" archway1jdrv0k2jzxztt8jllgjg335a0axn2aezc9gf9khx4xr0g65dzfvsak5h7m
+* "sARCH" archway1erqguqc3hmfajgu7e2dvgaccx6feu5ru3gyatdxu94p66j9hp7msn2kcqp : cx1f94585b61e47db9d5e036307f96a3251a0486a1 faucet: https://test.liquidfinance.xyz/
 
 BSC testnet:
 * "xCall Manager": 0x0d85A1B9f7982091A5C8bD56Af81fB4d2f0D50d5
 * "Asset Manager": 0x82E46886e1302Ed73dB89CA8A9ea8a4a18dC8c77
+* "BSC test token": 0x6d630CAA9bed9bB32F04e97e393E2C254ea95E17 : cx94432615eada11875c6a7ec3e63f58d5f032201e faucet:https://ikalas.com/app/bep20-faucet
 
 Havah Altair
 * "xCall Manager": cx517ff4ae7f570e072a5341b369db44b7bb84ac18
 * "Asset Manager": cxd11daaa5c731f5e178c2ac736aa97ed771e35cd1
+* "Havah tokens" : Native : cxfdc130734ff7ac47d31a14d1c4dd287e02a4b16e
 
 # Berlin testnet
 * "Balance Token": "cx026a11686efc8f52243415adb217ec9a1bc50433",
