@@ -73,6 +73,7 @@ faucet:https://ikalas.com/app/bep20-faucet
 Havah Altair
 * "xCall Manager": cx517ff4ae7f570e072a5341b369db44b7bb84ac18
 * "Asset Manager": cxd11daaa5c731f5e178c2ac736aa97ed771e35cd1
+* "bnUSD" : cx9e2d8470e4ab070b079da92c7bebbb31aa3f4274
 * "Havah tokens" : Native -> cxfdc130734ff7ac47d31a14d1c4dd287e02a4b16e
 
 # Berlin testnet
