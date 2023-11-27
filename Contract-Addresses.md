@@ -1,5 +1,5 @@
 # Mainnet Addresses
-
+## ICON
 * "governance":"cx44250a12074799e26fdeee75648ae47e2cc84219",
 * "baln":"cxf61cd5a45dc9f91c15aa65831a30a90d59a09619",
 * "bnUSD":"cx88fd7df7ddff82f7cc735c871dc519838cb235bb",
@@ -25,7 +25,10 @@
 * "Bribing" - "cx28497aef34ec44ad2be9249daddfbe34b54f309a"
 * "Asset Manager": "cxabea09a8c5f3efa54d0a0370b14715e6f2270591",
 * "XCall Manager": "cx227f747ab644a1f453a0708a55fe6155b9e0abbb",
-
+## Archway
+* "Asset Manager": archway1sg2kgqjhj7vyu0x9tflx4ju9vjn2x6c7g39vx3tv9ethfg9d9zns6ajpja
+* "Balanced Dollar": archway1l3m84nf7xagkdrcced2y0g367xphnea5uqc3mww3f83eh6h38nqqxnsxz7
+* "sArch": archway1t2llqsvwwunf98v692nqd5juudcmmlu3zk55utx7xtfvznel030saclvq6 https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 # Testnet Addresses
 Testnet UI: https://test.balanced.network
 
