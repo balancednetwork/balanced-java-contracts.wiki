@@ -25,7 +25,8 @@
 * "Bribing" - "cx28497aef34ec44ad2be9249daddfbe34b54f309a"
 * "Asset Manager": "cxabea09a8c5f3efa54d0a0370b14715e6f2270591",
 * "XCall Manager": "cx227f747ab644a1f453a0708a55fe6155b9e0abbb",
-* "sARCH": cxfe94530ee0d159db3e5b7dcffbcd0dfb360075c0
+* "sARCH": cxfe94530ee0d159db3e5b7dcffbcd0dfb360075c0
+
 ## Archway
 * "Asset Manager": archway1sg2kgqjhj7vyu0x9tflx4ju9vjn2x6c7g39vx3tv9ethfg9d9zns6ajpja
 * "Balanced Dollar": archway1l3m84nf7xagkdrcced2y0g367xphnea5uqc3mww3f83eh6h38nqqxnsxz7
