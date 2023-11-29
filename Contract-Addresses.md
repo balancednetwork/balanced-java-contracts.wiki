@@ -28,7 +28,9 @@
 ## Archway
 * "Asset Manager": archway1sg2kgqjhj7vyu0x9tflx4ju9vjn2x6c7g39vx3tv9ethfg9d9zns6ajpja
 * "Balanced Dollar": archway1l3m84nf7xagkdrcced2y0g367xphnea5uqc3mww3f83eh6h38nqqxnsxz7
-* "sArch": archway1t2llqsvwwunf98v692nqd5juudcmmlu3zk55utx7xtfvznel030saclvq6 https://docs.liquidfinance.xyz/community-resources/archway-mainnet
+* "sArch": archway1t2llqsvwwunf98v692nqd5juudcmmlu3zk55utx7xtfvznel030saclvq6 : cxfe94530ee0d159db3e5b7dcffbcd0dfb360075c0
+
+https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 # Testnet Addresses
 Testnet UI: https://test.balanced.network
 
