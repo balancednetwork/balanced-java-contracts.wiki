@@ -79,11 +79,11 @@ BSC testnet:
 * "BSC test token": 0x6d630CAA9bed9bB32F04e97e393E2C254ea95E17 -> cx94432615eada11875c6a7ec3e63f58d5f032201e 
 faucet:https://ikalas.com/app/bep20-faucet
 
-Havah Altair
-* "xCall Manager": cx517ff4ae7f570e072a5341b369db44b7bb84ac18
-* "Asset Manager": cxd11daaa5c731f5e178c2ac736aa97ed771e35cd1
-* "bnUSD" : cx9e2d8470e4ab070b079da92c7bebbb31aa3f4274
-* "Havah tokens" : Native -> cxfdc130734ff7ac47d31a14d1c4dd287e02a4b16e
+Avalance 
+* "xCall Manager": 0xd5CECE180a52e0353654B3337c985E8d5E056344
+* "Asset Manager": 0xFD6293A1f46C379193468dD64C65CC2B1DD6A149
+* "Oracle Proxy": 0x82E46886e1302Ed73dB89CA8A9ea8a4a18dC8c77
+* "hyUSDC(SPP)" : 0x23DDcBf59F4d1dB78F0aa05AC01BFb50A1f2daA5 -> cx687b9f66b86b42c6fc0a60f8d3f08ee2438e7fe5
 
 Havah Altair
 * "xCall Manager": cx517ff4ae7f570e072a5341b369db44b7bb84ac18
