@@ -91,6 +91,12 @@ Havah Altair
 * "bnUSD" : cx9e2d8470e4ab070b079da92c7bebbb31aa3f4274
 * "Havah tokens" : Native -> cxfdc130734ff7ac47d31a14d1c4dd287e02a4b16e
 
+Injective:
+* "Asset Manager": "inj18hzg4c8y6wg64npk7l2scvaw4cx2rffdjlfzws"
+* "XCall manager": "inj16x2meu3ysmzhufpvdknxdz5eqzhprv87rvl4h7"
+* "bnUSD": "inj1t6euq7h2pug68qhg4x0dp5cakxvsllnk9xv6en"
+* "staked Inj": inj1pmv03tjwu798ry6dyss4a2qn5dnmh7m7t9ljqe https://app.hydroprotocol.finance/lsd
+
 # Berlin testnet
 * "Balance Token": "cx026a11686efc8f52243415adb217ec9a1bc50433",
 * "Balanced Asset Manager": "cx957ee1fe04ced630f8e5d78ca74610cd55fc419d",
