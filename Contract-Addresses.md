@@ -95,7 +95,8 @@ Injective:
 * "Asset Manager": "inj18hzg4c8y6wg64npk7l2scvaw4cx2rffdjlfzws"
 * "XCall manager": "inj16x2meu3ysmzhufpvdknxdz5eqzhprv87rvl4h7"
 * "bnUSD": "inj1t6euq7h2pug68qhg4x0dp5cakxvsllnk9xv6en"
-* "staked Inj": inj1pmv03tjwu798ry6dyss4a2qn5dnmh7m7t9ljqe https://app.hydroprotocol.finance/lsd
+* "staked Inj": inj1pmv03tjwu798ry6dyss4a2qn5dnmh7m7t9ljqe -> cx6ebae2a0f12ca28e3da96e8e4ba095dde634fc05
+https://app.hydroprotocol.finance/lsd
 
 # Berlin testnet
 * "Balance Token": "cx026a11686efc8f52243415adb217ec9a1bc50433",
