@@ -97,6 +97,7 @@ Injective:
 * "bnUSD": "inj1t6euq7h2pug68qhg4x0dp5cakxvsllnk9xv6en"
 * "staked Inj": inj1pmv03tjwu798ry6dyss4a2qn5dnmh7m7t9ljqe -> cx6ebae2a0f12ca28e3da96e8e4ba095dde634fc05
 https://app.hydroprotocol.finance/lsd
+* "injUSDT": denom: peggy0x87aB3B4C8661e07D6372361211B96ed4Dc36B1B5 -> cx3e1ef3f5f55bb391c5f98212266c1240097677cf
 
 # Berlin testnet
 * "Balance Token": "cx026a11686efc8f52243415adb217ec9a1bc50433",
