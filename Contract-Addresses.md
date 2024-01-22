@@ -76,7 +76,7 @@ faucet: https://test.liquidfinance.xyz/
 BSC testnet:
 * "xCall Manager": 0x0d85A1B9f7982091A5C8bD56Af81fB4d2f0D50d5
 * "Asset Manager": 0x82E46886e1302Ed73dB89CA8A9ea8a4a18dC8c77
-* "bnUSD": 0xd3B1C93d731234982cc472e60fE0CA7b48D8CA67
+* "bnUSD": 0x004614cF92f5DD857cF45D00a8C6336bb04364eB
 * "BSC test token": 0x6d630CAA9bed9bB32F04e97e393E2C254ea95E17 -> cx94432615eada11875c6a7ec3e63f58d5f032201e 
 faucet:https://ikalas.com/app/bep20-faucet
 
