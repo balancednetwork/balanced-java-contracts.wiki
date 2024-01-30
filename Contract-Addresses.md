@@ -61,7 +61,6 @@ Balanced Lisbon Testnet Contracts:
 * "sicx": "cx2d013cb55781fb54b81d629aa4b611be2daec564",
 * "bBaln": "cxb0cafb790fb312e40d8c5ac88e15b15d46aad222",
 * "Balanced Savings":"cxf57a458a09bf8796024ecaad7ac6ac3987ed68d4",
-* "Balanced Savings Rate":"cxf9330aac7654f8de4e80d6342156f3dee41f071a"
 * "Asset Manager": "cxe9d69372f6233673a6ebe07862e12af4c2dca632",
 * "XCall Manager": "cx5040180f7b0cd742658cb9050a289eca03083b70",
 * "XCall": "cx15a339fa60bd86225050b22ea8cd4a9d7cd8bb83",
