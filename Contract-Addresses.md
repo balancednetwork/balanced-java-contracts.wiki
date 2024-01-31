@@ -123,6 +123,8 @@ https://app.hydroprotocol.finance/lsd
 * "Staked ICX": "cxb7d63658e3375f701af9d420ea351d0736760634",
 * "Staked ICX Manager": "cxe41e5f42b982eb88f80381ae776d1aac09b74885"
 * "Balanced XCall Manager": "cx84488554824ebad1aa9c6a6c5881b5e49ad2c27c"
+* "Balanced Savings":"cx8b389fde95a67b2193aa066ff305796ad80f9b93",
+* "Balanced Trickler":"cx025d00ea1eb4f30d6b023828e2d1dc02a07e9c6e",
 
 Injective:
 * "Asset Manager": "inj1pz930arxklmtmeh5gz8et5q4p0ergn6wm9kfhk"
