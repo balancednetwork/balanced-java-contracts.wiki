@@ -38,6 +38,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 ## Avalance
 * "XCallManager": 0xDccd213951D8214fBACa720728474E2cEf9d247B
 * "OracleProxy": 0x78b7CD9308287DEb724527d8703c889e2d6C3708
+* "Asset Manager": 0xdf851B4f0D9b2323e03B3980b1C4Cf56273c0bd9
 
 # Testnet Addresses
 Testnet UI: https://test.balanced.network
