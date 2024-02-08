@@ -34,6 +34,11 @@
 * "sArch": archway1t2llqsvwwunf98v692nqd5juudcmmlu3zk55utx7xtfvznel030saclvq6 
 
 https://docs.liquidfinance.xyz/community-resources/archway-mainnet
+
+## Avalance
+* "xCallManager": 0xDccd213951D8214fBACa720728474E2cEf9d247B
+* "OracleProxy": 0x78b7CD9308287DEb724527d8703c889e2d6C3708
+
 # Testnet Addresses
 Testnet UI: https://test.balanced.network
 
