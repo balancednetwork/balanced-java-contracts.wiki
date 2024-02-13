@@ -32,6 +32,7 @@
 * "Asset Manager": archway1sg2kgqjhj7vyu0x9tflx4ju9vjn2x6c7g39vx3tv9ethfg9d9zns6ajpja
 * "Balanced Dollar": archway1l3m84nf7xagkdrcced2y0g367xphnea5uqc3mww3f83eh6h38nqqxnsxz7
 * "sArch": archway1t2llqsvwwunf98v692nqd5juudcmmlu3zk55utx7xtfvznel030saclvq6 
+* "archUSDC": cx22319ac7f412f53eabe3c9827acf5e27e9c6a95f
 
 https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 
