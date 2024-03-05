@@ -96,11 +96,11 @@ Avalance
 * "Oracle Proxy": 0x82E46886e1302Ed73dB89CA8A9ea8a4a18dC8c77
 * "hyUSDC(SPP)" : 0x23DDcBf59F4d1dB78F0aa05AC01BFb50A1f2daA5 -> cx687b9f66b86b42c6fc0a60f8d3f08ee2438e7fe5
 
-Havah Altair
-* "xCall Manager": cx517ff4ae7f570e072a5341b369db44b7bb84ac18
-* "Asset Manager": cxd11daaa5c731f5e178c2ac736aa97ed771e35cd1
-* "bnUSD" : cx9e2d8470e4ab070b079da92c7bebbb31aa3f4274
-* "Havah tokens" : Native -> cxfdc130734ff7ac47d31a14d1c4dd287e02a4b16e
+Havah VEGA
+* "xCall Manager": cxcdc67fe5357042cf3ede60b4e8789353bdf6625f
+* "Asset Manager": cx838f0149f14ccc2b5ce30b933ba4261f5403a978
+* "bnUSD" : 
+* "Havah tokens" : Native -> 
 
 Injective:
 * "Asset Manager": "inj18hzg4c8y6wg64npk7l2scvaw4cx2rffdjlfzws"
