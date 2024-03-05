@@ -100,7 +100,7 @@ Havah VEGA
 * "xCall Manager": cxcdc67fe5357042cf3ede60b4e8789353bdf6625f
 * "Asset Manager": cx838f0149f14ccc2b5ce30b933ba4261f5403a978
 * "bnUSD" : 
-* "Havah tokens" : Native -> 
+* "Havah tokens" : Native -> cxfd4d8379176c00be49112d12ae95c183c7008149
 
 Injective:
 * "Asset Manager": "inj18hzg4c8y6wg64npk7l2scvaw4cx2rffdjlfzws"
