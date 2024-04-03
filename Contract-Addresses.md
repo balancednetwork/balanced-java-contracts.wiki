@@ -106,7 +106,7 @@ Avalance
 Havah VEGA
 * "xCall Manager": cxcdc67fe5357042cf3ede60b4e8789353bdf6625f
 * "Asset Manager": cx838f0149f14ccc2b5ce30b933ba4261f5403a978
-* "bnUSD" : 
+* "bnUSD" : cx0709abd40a71ce1de9f0c49cd1d7c4015a53df32
 * "Havah tokens" : Native -> cxfd4d8379176c00be49112d12ae95c183c7008149
 
 Injective:
