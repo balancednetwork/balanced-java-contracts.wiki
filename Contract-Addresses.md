@@ -41,6 +41,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "XCallManager": 0xDccd213951D8214fBACa720728474E2cEf9d247B
 * "OracleProxy": 0x78b7CD9308287DEb724527d8703c889e2d6C3708
 * "Asset Manager": 0xdf851B4f0D9b2323e03B3980b1C4Cf56273c0bd9
+* "bnUSD": 0xdBDd50997361522495EcFE57EBb6850dA0E4C699
 
 ## BSC
 * "XCallManager": 0x8B3873e46b3923c15B7aAF1f4774585a908de226
