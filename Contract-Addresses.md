@@ -48,6 +48,11 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "Asset Manager": 0x69e81Cea7889608A63947814893ad1B86DcC03Aa
 * "bnUSD": 0xc65132325bD4FcF2Ec5F3a9375487163B6999206
 
+## Havah
+* "XCallManager": cx49afee1a85186bacb921c5a8ee1df329e006e340
+* "Asset Manager": cx9d6114d4187ee7ff7061a3faaf4dbc76b0c2c440
+* "bnUSD": cx4b40466250f9ccf04cc92da1b6633968ba3ec7cc
+
 # Testnet Addresses
 Testnet UI: https://test.balanced.network
 
