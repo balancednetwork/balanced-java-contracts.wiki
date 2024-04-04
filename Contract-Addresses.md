@@ -46,7 +46,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 ## BSC
 * "XCallManager": 0x8B3873e46b3923c15B7aAF1f4774585a908de226
 * "Asset Manager": 0x69e81Cea7889608A63947814893ad1B86DcC03Aa
-
+* "bnUSD": 0xc65132325bD4FcF2Ec5F3a9375487163B6999206
 
 # Testnet Addresses
 Testnet UI: https://test.balanced.network
