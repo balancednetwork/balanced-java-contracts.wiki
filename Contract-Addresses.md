@@ -91,6 +91,7 @@ Balanced Lisbon Testnet Contracts:
 Archway constantine:
 * "Asset Manager": archway18kf5sjwk4z007ulz8lhgsjjk860rup0n65a84nkys08s522gt5yqwdasmr
 * "bnUSD" archway1jdrv0k2jzxztt8jllgjg335a0axn2aezc9gf9khx4xr0g65dzfvsak5h7m
+* "XCall Manager": "archway1cdsttpfphreyg567dm7w4tqjjpjmsx4y7mjav23uvjsd5vu5gyxsyt58wy"
 * "sARCH" archway1erqguqc3hmfajgu7e2dvgaccx6feu5ru3gyatdxu94p66j9hp7msn2kcqp -> cx1f94585b61e47db9d5e036307f96a3251a0486a1 
 faucet: https://test.liquidfinance.xyz/
 
