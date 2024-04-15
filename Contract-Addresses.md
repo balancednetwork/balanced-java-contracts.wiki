@@ -54,9 +54,9 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "bnUSD": cx4b40466250f9ccf04cc92da1b6633968ba3ec7cc
 
 ## Injective
-* "XCallManager": inj1m8j5kpwytntymkxrwln5s734tjhvnh3nyquh20
-* "Asset Manager": inj165xahv6dfsjtw27cn65gglll8gjv75xzm8e68s
-* "bnUSD": inj1dmdz8qx8t9zspq2c7kjqjdz7xfh5jjgu9zgh0z
+* "XCallManager": inj1dsq24kt9l7pw6qd29y8e4p4m3az8e8zd6ugmux
+* "Asset Manager": inj1hayj9xnlh44sn29sgggn3jwl3ktl6djwcven25
+* "bnUSD": inj1qspaxnztkkzahvp6scq6xfpgafejmj2td83r9j
 
 
 # Testnet Addresses
