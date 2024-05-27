@@ -170,3 +170,33 @@ Injective:
 * "XCall manager": "inj1nd4yu9gc87vhcqclw47evs3syh0pkj6lxhhwkh"
 * "bnUSD": "inj1rl4fwafjpt8vu9phfs9y5yufh4ud737v30nz0m"
 * "staked Inj": inj1g8588zas47n9cf9cdh6sr0klp7qc96wyzmgpl4 https://app.hydroprotocol.finance/lsd
+
+# Devnet
+
+## ICON chain (devnet):
+
+* "Native XCall": "cx3088b3d68b1eadcb3047827db19a9603af0ba0ae"
+* "Balanced Governance": "cxae9a7cb7b7fe33c7f942973f830282da3f8d707b"
+* "Balance Token": "cx9301ed0293882ccc8ff974eb5f9acff73f0d1711"
+* "Balanced Worker Token" "cxab8106e6290b10e6b4ebe8ece9be236f76254fd8"
+* "Balanced DEX": "cxc1d5ef649232cebdadca26dbb9b74c851026ccde"
+* "Balanced FeeHandler": "cx10792803d4bbcc7911e5c5e75642e17c61cdd27c"
+* "Balanced Loans": "cx5422f07ea448e6ee3c76f4b471e2655f7f146a32"
+* "Balanced Rebalancing": "cx846ec2a9deab3ba1a2f227d98ff57763973e2d81"
+* "Balanced Rewards": "cx946411b833727f0fa9f33b828ebc50608d905e2a"
+* "Balanced Dollar": "cxdb93bf06fd62a28a3275cc477cab7c2f10e822be"
+* "Balanced DAOfund": "cxce826ba1543d7f0b5ac30dba22c0a8cb999f2dbf"
+* "Balanced Dividends": "cxac14368e098add2d59c6168ca2f3720d88f20b3c"
+* "Balanced Reserve Fund": "cxea7a81ea48b3681262fc9c4c1f5a9d05093476a6"
+* "Balanced Router": "cxeb47177ffa6bea7923a8ff80b0a7faa95b238838"
+* "Balanced StakedLP": "cx1f03cba225291c8f486d5a02f6c1dead500b45f7"
+* "Balanced Savings": "cx3e5e3c2639ff6f183cdf70a9b356de11bc3e0442"
+* "Balanced Oracle": "cx71012a9a933ef4d046fb9a2ee7a151ada20ebdab"
+* "Balanced XCall Manager": "cx19ddba6951a1c611dbdad841f5d246e83f33a4ea"
+* "Balanced-ICON Burner": "cx17d84ae59a4b964377871e34d1f1d49856a39a30"
+* "Balanced Peg Stability": "cx8da060a8e321e98b8ed66659d022c0af2756c9e7"
+* "Balanced Asset Manager": "cx301f493b77eb9e2649327c8823b2a3b51f9e0721"
+* "Band Oracle": "cx3d3e8ee29f5039bd9ef7b569224564a44dc1b851"
+* "Staked ICX Manager": "cxb6c2b04ecdaa328ddcb6623e63da61e3697d6ee1"
+* "Boosted Baln": "cx92ab56d051e0c91bbbb1aa3f48f3b98253cacf33"
+* "Staked ICX": "cx54694fdca3cdf71e8fa75490bbb7dad777be314e"
