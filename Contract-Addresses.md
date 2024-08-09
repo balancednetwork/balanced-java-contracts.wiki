@@ -142,6 +142,16 @@ Havah VEGA
 * "bnUSD" : cx0709abd40a71ce1de9f0c49cd1d7c4015a53df32
 * "Havah tokens" : Native -> cxfd4d8379176c00be49112d12ae95c183c7008149
 
+SUI Testnet
+* "Network Id": sui-test
+* "xCall Manager Id": 0xa59721787fe1a55b80ea5d39f87aadb1d6a6057cf2e6e6498e164de8da055707
+* "xCall Manager Storage": 0x44e48b95c1c4501e24f57e1201f0d31e6225d215261e09ab2926fcbe84a3de3c
+* "Asset Manager Id": 0xd6af9bdb9b88dddc0080ac4d5c0b2eef2d0fd1a996d5c9d32d9ecb3933e1163c
+* "Asset Manager Storage": 0x0aa4c8167eec01ac0d9ccad7f8d16bf4b8fb813b0ab4065c0a3950339db6458a
+* "bnUSD Id" : 0xe192355a6c138c498060bc91e5e68b2dbdf894b3cad4daf4f66a84c60e592fbc
+* "bnUSD Storage": 0xf4c3e5febfeb20a999c0621c3916d7b030a767076c117d1fa3d6f4f4413398c9
+* "SUI tokens" : Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
+
 Injective:
 * "Asset Manager": "inj18hzg4c8y6wg64npk7l2scvaw4cx2rffdjlfzws"
 * "XCall manager": "inj16x2meu3ysmzhufpvdknxdz5eqzhprv87rvl4h7"
