@@ -144,13 +144,19 @@ Havah VEGA
 
 SUI Testnet
 * "Network Id": sui-test
-* "Balanced Package Id" : 0xf431e609f95848ceb448563bce855cc7075713fb25c4b5996d9495800615eef6
-* "xCall Manager Id": 0xa59721787fe1a55b80ea5d39f87aadb1d6a6057cf2e6e6498e164de8da055707
-* "xCall Manager Storage": 0x44e48b95c1c4501e24f57e1201f0d31e6225d215261e09ab2926fcbe84a3de3c
-* "Asset Manager Id": 0xd6af9bdb9b88dddc0080ac4d5c0b2eef2d0fd1a996d5c9d32d9ecb3933e1163c
-* "Asset Manager Storage": 0x0aa4c8167eec01ac0d9ccad7f8d16bf4b8fb813b0ab4065c0a3950339db6458a
-* "bnUSD Id" : 0xe192355a6c138c498060bc91e5e68b2dbdf894b3cad4daf4f66a84c60e592fbc
-* "bnUSD Storage": 0xf4c3e5febfeb20a999c0621c3916d7b030a767076c117d1fa3d6f4f4413398c9
+* "Balanced Package Id" : 0xbaa0fb7107f9a01ef1cd10c5464534943df999c5b69829006ff14866c56b2b44
+
+* "xCall Manager Module": xcall_manager
+* "xCall Manager Id": 0xafa02d4592affcb14285a5dfd585ef5b47ad7ad68b4bbdcb659342915f8dd982
+* "xCall Manager Storage": 0x1b8071a73e61a4b60e026875061311e9f9146d89ceb1120c35519f8e4dc47b2f
+
+* "Asset Manager Module": asset_manager
+* "Asset Manager Id": 0x0d7e657ed9e5494dccd2abcfec849d471bc43716a03a7b48b78bdc906b55535d
+* "Asset Manager Storage": 0x323451f3f9526a54469f3d1db25d384dc5d9d20b63ad0db0bb42d62e0a0bf154
+
+* "bnUSD Module": balanced_dollar_crosschain
+* "bnUSD Id" : 0xb3ffbef01bb8d5067ee36f2ddafac049ae62b7d4f70c349c9bb579b9a271e942
+* "bnUSD Storage": 0x1ecad1dfd5c22849414ba2f68113cc182a93ff01d9901c4800d0168ffd6e0cf5
 * "SUI tokens" : Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
 
 Injective:
