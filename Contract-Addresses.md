@@ -80,8 +80,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 
 ## SUI
 * "Network Id": sui
-* "Balanced Package Id" : 0x8e5eea2ec2d387432a423813107bd873dfb05c2ed22a9c8f61d55211b759560b(original)
-                          0xa97a20d45ac112d08ada0695956ed072ca8e9c848acf80617f8451efb7e1fcec(latest)
+* "Balanced Package Id" : 0x8e5eea2ec2d387432a423813107bd873dfb05c2ed22a9c8f61d55211b759560b
 
 ### "xCall Manager Module": xcall_manager
 * "xCall Manager Id": 0xa1fe210d98fb18114455e75f241ab985375dfa27720181268d92fe3499a1111e
@@ -165,7 +164,9 @@ Havah VEGA
 
 SUI Testnet
 * "Network Id": sui-test
-* "Balanced Package Id" : 0xbaa0fb7107f9a01ef1cd10c5464534943df999c5b69829006ff14866c56b2b44
+* "Balanced Package Id" : 0xbaa0fb7107f9a01ef1cd10c5464534943df999c5b69829006ff14866c56b2b44(original)
+-                         0xa97a20d45ac112d08ada0695956ed072ca8e9c848acf80617f8451efb7e1fcec(latest)
+
 
 * "xCall Manager Module": xcall_manager
 * "xCall Manager Id": 0xafa02d4592affcb14285a5dfd585ef5b47ad7ad68b4bbdcb659342915f8dd982
