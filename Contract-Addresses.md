@@ -165,7 +165,7 @@ Havah VEGA
 SUI Testnet
 * "Network Id": sui-test
 * "Balanced Package Id" : 0xbaa0fb7107f9a01ef1cd10c5464534943df999c5b69829006ff14866c56b2b44(original)
--                         0xa97a20d45ac112d08ada0695956ed072ca8e9c848acf80617f8451efb7e1fcec(latest)
+                        : 0xa97a20d45ac112d08ada0695956ed072ca8e9c848acf80617f8451efb7e1fcec(latest)
 
 
 * "xCall Manager Module": xcall_manager
