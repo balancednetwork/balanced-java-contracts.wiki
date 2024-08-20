@@ -81,7 +81,8 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 ## SUI
 * "Network Id": sui
 * "Balanced Package Id" : 0x8e5eea2ec2d387432a423813107bd873dfb05c2ed22a9c8f61d55211b759560b (Original)
-                        : 0x7f27e41ab0c03c2e465ec3eaa55a40d4a9bb3370ac08f954bb8e6d7e236552e5 (Latest)
+                        : 0x7f27e41ab0c03c2e465ec3eaa55a40d4a9bb3370ac08f954bb8e6d7e236552e5 (Upgrade 1)
+                        : 0xd5aa24a346fd89468d13f00f57162df8a498ec11c197df2bc4257ad74fa977b1 (Upgrade 2)
 
 ### "xCall Manager Module": xcall_manager
 * "xCall Manager Id": 0xa1fe210d98fb18114455e75f241ab985375dfa27720181268d92fe3499a1111e
