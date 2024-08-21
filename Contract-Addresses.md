@@ -169,6 +169,7 @@ SUI Testnet
 * "Balanced Package Id" : 0xbaa0fb7107f9a01ef1cd10c5464534943df999c5b69829006ff14866c56b2b44 (original)
                         : 0xa97a20d45ac112d08ada0695956ed072ca8e9c848acf80617f8451efb7e1fcec (upgrade 1)
                         : 0x28ffe81f26e9011809091dfd6b8ab7f2983ea2187b2a2641bd8f58ad7526247d (upgrade 2)
+                        : 0x271fe2081b77cc53b87f4bff094407e8c42dfa356ccb37f59e722259fa06dd85 (latest) 
 
 
 * "xCall Manager Module": xcall_manager
