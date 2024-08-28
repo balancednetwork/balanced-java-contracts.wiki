@@ -78,30 +78,33 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "AssetManager": 0x18274b9755C9d0D31e8863aDd1D6019B16a0B316
 * "bnUSD": 0x9990Be34D6666C0a69C9504310aebd6fbdb8E699
 
+
 ## SUI
-* "Network Id": sui
-* "Balanced Package Id" - 0xd5aa24a346fd89468d13f00f57162df8a498ec11c197df2bc4257ad74fa977b1(Latest - active one to call)
-                        - 0x8e5eea2ec2d387432a423813107bd873dfb05c2ed22a9c8f61d55211b759560b (Original - events emitted here)
-                        - 0x7f27e41ab0c03c2e465ec3eaa55a40d4a9bb3370ac08f954bb8e6d7e236552e5 (Upgrade 1)
 
-### "xCall Manager Module": xcall_manager
-* "xCall Manager Id": 0xa1fe210d98fb18114455e75f241ab985375dfa27720181268d92fe3499a1111e
-* "xCall Manager Storage": 0x1bbf52529d14124738fac0abc1386670b7927b6d68cab7f9bd998a0c0b274042
-* "xCall Manager admin cap": 0xe67afab33a6387e42dcaf6c9fec37ecd86064310402e94a7357102680f065b8a
+### Network ID
+- sui
 
-### "Asset Manager Module": asset_manager
-* "Asset Manager Id": 0x1c1795e30fbc0b9c18543527940446e7601f5a3ca4db9830da4f3c68557e1fb3
-* "Asset Manager Storage": 0x25c200a947fd16903d9daea8e4c4b96468cf08d002394b7f1933b636e0a0d500
-* "Asset Manager admin cap": 0xb782b253b9e8d30a218adbc30741363a839e7db08757ff851c17ba50ee69bf3a
+### Balanced Package IDs
+- Latest Package ID: 0xd5aa24a346fd89468d13f00f57162df8a498ec11c197df2bc4257ad74fa977b1 (Active)
+- Original Package ID: 0x8e5eea2ec2d387432a423813107bd873dfb05c2ed22a9c8f61d55211b759560b (Events emitted)
+- Upgrade 1 Package ID: 0x7f27e41ab0c03c2e465ec3eaa55a40d4a9bb3370ac08f954bb8e6d7e236552e5
 
-### "bnUSD Module": balanced_dollar_crosschain
-* "Balanced Dollar Token" : 0x03917a812fe4a6d6bc779c5ab53f8a80ba741f8af04121193fc44e0f662e2ceb::balanced_dollar::BALANCED_DOLLAR
+### xCall Manager Module
+- ID: 0xa1fe210d98fb18114455e75f241ab985375dfa27720181268d92fe3499a1111e
+- Storage: 0x1bbf52529d14124738fac0abc1386670b7927b6d68cab7f9bd998a0c0b274042
+- Admin Cap: 0xe67afab33a6387e42dcaf6c9fec37ecd86064310402e94a7357102680f065b8a
 
-* "bnUSD Id" : 0xa2d713bd53ccb8855f9d5ac8f174e07450f2ff18e9bbfaa4e17f90f28b919230
-* "bnUSD Storage": 0xd28c9da258f082d5a98556fc08760ec321451216087609acd2ff654d9827c5b5
-* "bnUSD admin cap": 0x2d2db780954dadb1cd5dafe734d79bf546122b0e46bfa173740ffa2663a6820d
-* "SUI tokens" : Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
+### Asset Manager Module
+- ID: 0x1c1795e30fbc0b9c18543527940446e7601f5a3ca4db9830da4f3c68557e1fb3
+- Storage: 0x25c200a947fd16903d9daea8e4c4b96468cf08d002394b7f1933b636e0a0d500
+- Admin Cap: 0xb782b253b9e8d30a218adbc30741363a839e7db08757ff851c17ba50ee69bf3a
 
+### bnUSD Module
+- Balanced Dollar Token: 0x03917a812fe4a6d6bc779c5ab53f8a80ba741f8af04121193fc44e0f662e2ceb::balanced_dollar::BALANCED_DOLLAR
+- bnUSD ID: 0xa2d713bd53ccb8855f9d5ac8f174e07450f2ff18e9bbfaa4e17f90f28b919230
+- bnUSD Storage: 0xd28c9da258f082d5a98556fc08760ec321451216087609acd2ff654d9827c5b5
+- bnUSD Admin Cap: 0x2d2db780954dadb1cd5dafe734d79bf546122b0e46bfa173740ffa2663a6820d
+- SUI Tokens: Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
 
 # Testnet Addresses
 Testnet UI: https://test.balanced.network
