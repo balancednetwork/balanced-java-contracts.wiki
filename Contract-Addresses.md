@@ -95,6 +95,8 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "Asset Manager admin cap": 0xb782b253b9e8d30a218adbc30741363a839e7db08757ff851c17ba50ee69bf3a
 
 ### "bnUSD Module": balanced_dollar_crosschain
+* "Balanced Dollar Token" : 0x03917a812fe4a6d6bc779c5ab53f8a80ba741f8af04121193fc44e0f662e2ceb::balanced_dollar::BALANCED_DOLLAR
+
 * "bnUSD Id" : 0xa2d713bd53ccb8855f9d5ac8f174e07450f2ff18e9bbfaa4e17f90f28b919230
 * "bnUSD Storage": 0xd28c9da258f082d5a98556fc08760ec321451216087609acd2ff654d9827c5b5
 * "bnUSD admin cap": 0x2d2db780954dadb1cd5dafe734d79bf546122b0e46bfa173740ffa2663a6820d
