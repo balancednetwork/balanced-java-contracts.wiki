@@ -179,18 +179,18 @@ SUI Testnet
   - 0x28ffe81f26e9011809091dfd6b8ab7f2983ea2187b2a2641bd8f58ad7526247d (upgrade 2)
   - 0x271fe2081b77cc53b87f4bff094407e8c42dfa356ccb37f59e722259fa06dd85 (latest)
 
-xCall Manager Module: xcall_manager
-- xCall Manager Id: 0xafa02d4592affcb14285a5dfd585ef5b47ad7ad68b4bbdcb659342915f8dd982
-- xCall Manager Storage: 0x1b8071a73e61a4b60e026875061311e9f9146d89ceb1120c35519f8e4dc47b2f
+- xCall Manager Module: xcall_manager
+  - xCall Manager Id: 0xafa02d4592affcb14285a5dfd585ef5b47ad7ad68b4bbdcb659342915f8dd982
+  - xCall Manager Storage: 0x1b8071a73e61a4b60e026875061311e9f9146d89ceb1120c35519f8e4dc47b2f
 
-Asset Manager Module: asset_manager
-- Asset Manager Id: 0x0d7e657ed9e5494dccd2abcfec849d471bc43716a03a7b48b78bdc906b55535d
-- Asset Manager Storage: 0x323451f3f9526a54469f3d1db25d384dc5d9d20b63ad0db0bb42d62e0a0bf154
+- Asset Manager Module: asset_manager
+  - Asset Manager Id: 0x0d7e657ed9e5494dccd2abcfec849d471bc43716a03a7b48b78bdc906b55535d
+  - Asset Manager Storage: 0x323451f3f9526a54469f3d1db25d384dc5d9d20b63ad0db0bb42d62e0a0bf154
 
-bnUSD Module: balanced_dollar_crosschain
-- bnUSD Id: 0xb3ffbef01bb8d5067ee36f2ddafac049ae62b7d4f70c349c9bb579b9a271e942
-- bnUSD Storage: 0x1ecad1dfd5c22849414ba2f68113cc182a93ff01d9901c4800d0168ffd6e0cf5
-- SUI tokens: Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
+- bnUSD Module: balanced_dollar_crosschain
+  - bnUSD Id: 0xb3ffbef01bb8d5067ee36f2ddafac049ae62b7d4f70c349c9bb579b9a271e942
+  - bnUSD Storage: 0x1ecad1dfd5c22849414ba2f68113cc182a93ff01d9901c4800d0168ffd6e0cf5
+  - SUI tokens: Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
 
 Injective:
 * "Asset Manager": "inj18hzg4c8y6wg64npk7l2scvaw4cx2rffdjlfzws"
