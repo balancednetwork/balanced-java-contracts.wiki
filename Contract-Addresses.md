@@ -84,7 +84,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 - sui
 
 ### Balanced Package IDs
-- Latest Package ID: 0xd5aa24a346fd89468d13f00f57162df8a498ec11c197df2bc4257ad74fa977b1 (Active)
+- Latest Package ID: 0x52af654cd5f58aaf99638d71fd46896637abff823a9c6e152a297b9832a7ee72 (Active)
 - Original Package ID: 0x8e5eea2ec2d387432a423813107bd873dfb05c2ed22a9c8f61d55211b759560b (Events emitted)
 - Upgrade 1 Package ID: 0x7f27e41ab0c03c2e465ec3eaa55a40d4a9bb3370ac08f954bb8e6d7e236552e5
 
