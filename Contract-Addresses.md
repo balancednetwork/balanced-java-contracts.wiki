@@ -85,6 +85,14 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "bnUSD": CAKU2J5T4TOMFATA56XRDZMQHNBFIOQW3JDZQNQBLNLV7LEWYTNYU6VX
 * "Native Token": CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA
 
+## Solana
+* Network Id: solana
+* "XCallManager": Ganbqm2tJ8SuaN6kSRWsJhXGb7aLCvHLuCySxCfkXPVL
+* "AssetManager": 4u979CPSHUeJQbCYUAvoki4CQHDiG1257vt2DaJULPV9
+* "bnUSD": 
+* "bnUSD Token": 
+* "Native Token": 11111111111111111111111111111111
+
 ## SUI Network
 
 ### Network ID
@@ -205,6 +213,14 @@ SUI Testnet
 * "AssetManager": CBTIB42NSEROAOZ42UJ2WOHXQT2PZ35N5L2N7BSET3H2WXDMMNZYCABI
 * "bnUSD": CCHJ4WZ4U7BTBRONE62ILQ3DMWIA5AMVTGNF3IFAYOHGKI2X3LG2UHPV
 * "Native Token": CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC
+
+## Solana Testnet(Solana devnet)
+* Network Id: solana-test
+* "XCallManager": 4eAQxDi6UJokDysb9YMrXNJNcRChotpYory5M5ReD16i
+* "AssetManager": 5G7Q2xM5qU4UWd3z4CW9YSEiVnfZmTUS1mbhSSZwTEJQ
+* "bnUSD": Ahs9cC6PMGhasB5zUboUVNBJxAStmX1aeENDiWLz2AXH
+* "bnUSD Token": 74mp1wp93rFEpNzUrtQgsrbKZgpSxJ9SmzQrjyYBfLXA
+* "Native Token": 11111111111111111111111111111111
 
 Injective:
 * "Asset Manager": "inj18hzg4c8y6wg64npk7l2scvaw4cx2rffdjlfzws"
