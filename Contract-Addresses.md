@@ -89,8 +89,8 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * Network Id: solana
 * "XCallManager": Ganbqm2tJ8SuaN6kSRWsJhXGb7aLCvHLuCySxCfkXPVL
 * "AssetManager": 4u979CPSHUeJQbCYUAvoki4CQHDiG1257vt2DaJULPV9
-* "bnUSD": 
-* "bnUSD Token": 
+* "bnUSD": 3JfaNQh3zRyBQ3spQJJWKmgRcXuQrcNrpLH5pDvaX2gG
+* "bnUSD Token": 2yN29zk8jgRTW7GUF9WwYAEz8vvABVnvbfQc5DpGi9CJ
 * "Native Token": 11111111111111111111111111111111
 
 ## SUI Network
