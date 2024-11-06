@@ -48,6 +48,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "XCallManager": 0x8B3873e46b3923c15B7aAF1f4774585a908de226
 * "Asset Manager": 0x69e81Cea7889608A63947814893ad1B86DcC03Aa
 * "bnUSD": 0xc65132325bD4FcF2Ec5F3a9375487163B6999206
+* "Sicx" : 0xd94F0Aea6d6f14C012d992e8886C8C1736921e10
 
 ## Havah
 * "XCallManager": cx49afee1a85186bacb921c5a8ee1df329e006e340
@@ -63,16 +64,19 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "XCallManager": 0xDccd213951D8214fBACa720728474E2cEf9d247B
 * "Asset Manager": 0x78b7CD9308287DEb724527d8703c889e2d6C3708
 * "bnUSD": 0xA67f4b09Eed22f8201Ee0637CbE9d654E63F946e
+* "Sicx" : 0xD336c74B840f9962cF2c666f8666d6d61Ec24440
 
 ## BASE
 * "XCallManager": 0xbcbd42Ab3c9d219b9c992Cc984DD2a77AfD95EF3
 * "Asset Manager": 0xDccd213951D8214fBACa720728474E2cEf9d247B
 * "bnUSD": 0x78b7CD9308287DEb724527d8703c889e2d6C3708
+* "Sicx" : 0xd94F0Aea6d6f14C012d992e8886C8C1736921e10
 
 ## Optimism
 * "XCallManager": 0x4c6C68E8F5206EE4a1690C808cfF5c3fD35b512F
 * "AssetManager":0xbcbd42Ab3c9d219b9c992Cc984DD2a77AfD95EF3
 * "bnUSD": 0xdccd213951d8214fbaca720728474e2cef9d247b
+* "Sicx" : 0x91b36B5b078A3150EA05d5451b3feB608CFcEEE1
 
 ## Polygon
 * "XCallManager": 0xc65132325bD4FcF2Ec5F3a9375487163B6999206
