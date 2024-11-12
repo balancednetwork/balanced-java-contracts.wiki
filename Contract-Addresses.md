@@ -191,6 +191,12 @@ Avalance
 * "baln" : 0x45AcE58573697981A0122e5D0F5CF611fBF7c2f7
 * "sicx" : 0xab7b4fc585eA14432e367c18412D0e310f1798ee
 
+Nibiru
+* "Nid": 0x1c2a.nibiru
+* "xCall Manager": 0x4D6b0b76e0546C4449ee82aa67608ce9E2A11DB7
+* "Asset Manager": 0x7e64542d12aCCDA272fa1f9FaF2e3CeD1eEAFF52
+* "bnUSD": 0xE0873a0c563c9B05332B8e9468E817472ed6D0ce
+
 Havah VEGA
 * "xCall Manager": cxcdc67fe5357042cf3ede60b4e8789353bdf6625f
 * "Asset Manager": cx838f0149f14ccc2b5ce30b933ba4261f5403a978
