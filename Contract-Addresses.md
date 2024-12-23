@@ -146,7 +146,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 - SUI Tokens: Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
 
 ### Balanced Crosschain
-- Latest Package ID: 0x2bda1780dc59243386d205f1855cde689dbbb87003d71a2518832638589d48cf (Active)
+- Latest Package ID: 0x0420fdd0afe2f06f2ecac4395503565dcb6abaf4b5310298d4abe5f2667911ad (Active)
                      0x2bda1780dc59243386d205f1855cde689dbbb87003d71a2518832638589d48cf (Active w/o cross_transfer_exact)
 
 ### Sicx Crosschain Module
