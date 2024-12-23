@@ -61,6 +61,8 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "XCallManager": inj1dsq24kt9l7pw6qd29y8e4p4m3az8e8zd6ugmux
 * "Asset Manager": inj1hayj9xnlh44sn29sgggn3jwl3ktl6djwcven25
 * "bnUSD": inj1qspaxnztkkzahvp6scq6xfpgafejmj2td83r9j
+* "Sicx": inj1lhv6q3w9akshmrrnw3vzuvcteh9ca8xwpwlfy3
+* "Baln": inj10207z3hn49q2w59tl8e3ctwhet7wqg9neey0nj
 
 ## Arbitrum
 * "XCallManager": 0xDccd213951D8214fBACa720728474E2cEf9d247B
@@ -104,8 +106,12 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * Network Id: solana
 * "XCallManager": Ganbqm2tJ8SuaN6kSRWsJhXGb7aLCvHLuCySxCfkXPVL
 * "AssetManager": 4u979CPSHUeJQbCYUAvoki4CQHDiG1257vt2DaJULPV9
-* "bnUSD": 3JfaNQh3zRyBQ3spQJJWKmgRcXuQrcNrpLH5pDvaX2gG
+* "bnUSD Crosschain": 3JfaNQh3zRyBQ3spQJJWKmgRcXuQrcNrpLH5pDvaX2gG
+* "Sicx Crosschain": FdgRnNYHH8VGUFdCwSDR4scKMUfM5rcRSwSeG4g3vZe5
+* "Baln Croschain": 2mNamZY5bmHCdeogxjSdU5ZXo2KiYanjuxebLaUb7aa7
 * "bnUSD Token": 2yN29zk8jgRTW7GUF9WwYAEz8vvABVnvbfQc5DpGi9CJ
+* "Sicx Token": 5N43m6JGxrZ6fW7MrwdbjgY93yjCj7krkcaTA7oRknj6
+* "Baln Token": BH4TZqN9TXnkjiLEQZ9xuXo85YaGoonM4PHpcjHEoTAx
 * "Native Token": 11111111111111111111111111111111
 
 ## SUI Network
