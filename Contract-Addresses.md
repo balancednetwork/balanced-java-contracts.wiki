@@ -64,6 +64,12 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 * "Sicx": inj1lhv6q3w9akshmrrnw3vzuvcteh9ca8xwpwlfy3
 * "Baln": inj10207z3hn49q2w59tl8e3ctwhet7wqg9neey0nj
 
+- These tokens are in injective as native tokens with following denom:
+* "BnUsd denom": factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1qspaxnztkkzahvp6scq6xfpgafejmj2td83r9j
+* "Sicx denom": factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj1lhv6q3w9akshmrrnw3vzuvcteh9ca8xwpwlfy3
+* "Sicx denom": factory/inj14ejqjyq8um4p3xfqj74yld5waqljf88f9eneuk/inj10207z3hn49q2w59tl8e3ctwhet7wqg9neey0nj
+
+
 ## Arbitrum
 * "XCallManager": 0xDccd213951D8214fBACa720728474E2cEf9d247B
 * "Asset Manager": 0x78b7CD9308287DEb724527d8703c889e2d6C3708
