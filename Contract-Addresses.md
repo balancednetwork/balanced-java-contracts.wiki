@@ -151,17 +151,19 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 
 ### Sicx Crosschain Module
 - Module Name: sicx_crosschain
+- SICX Token: 0x84bf1838f4fb91b22fe12af02658c27f53f89c36f2ea6c8b6a878f0e48ec1b4e::sicx::SICX
 - ID: 0xaa3d4dbb163666f81666806ddd7e17282e5e09cddca08532761efd4ab6968c4e
 - Storage: 0x7dbf97c738741bc26fa62b1eb8fc18e5d39f551337261d45b7d75c21186fada1
 - Admin Cap: 0xcb42b1af751f5798333506c50fab252230e213cc2c8897e508d1c3be84d49f14
 
 ### Baln Crosschain Module
 - Module Name: baln_crosschain
+- BALN Token: 0x3ae6be8e58c0e0715764971b750709e67c6de33e38bbecafe25b5f3dd5080a39::balanced_token::BALANCED_TOKEN
 - ID: 0x0e5811de1fbbd9897e32c1023d4348838e9508d6332234daa16abb88d23d665b
 - Storage: 0x1c2bdf16b54bf2f51b4861e3b987ed8d50b5321e775682ab001e7cb0a27e57ca
 - Admin Cap: 0xfa64df56760bf79ed9a2ee3d244cd4e0e958d7c1b595e940951d8492afda27b1
 
-### Bnusd Crosschain module
+### Bnusd Crosschain module(NOT ACTIVE)
 - Module Name: bnusd_crosschain
 - Bnusd Token: 0x03917a812fe4a6d6bc779c5ab53f8a80ba741f8af04121193fc44e0f662e2ceb::balanced_dollar::BALANCED_DOLLAR
 - bnUSD ID: 0xa2d713bd53ccb8855f9d5ac8f174e07450f2ff18e9bbfaa4e17f90f28b919230
