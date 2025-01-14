@@ -163,7 +163,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 - Admin Cap: 0xcb42b1af751f5798333506c50fab252230e213cc2c8897e508d1c3be84d49f14
 
 ### Baln Crosschain Module
-- Module Name: baln_crosschain
+- Module Name: balanced_token_crosschain
 - BALN Token: 0x3ae6be8e58c0e0715764971b750709e67c6de33e38bbecafe25b5f3dd5080a39::balanced_token::BALANCED_TOKEN
 - ID: 0x0e5811de1fbbd9897e32c1023d4348838e9508d6332234daa16abb88d23d665b
 - Storage: 0x1c2bdf16b54bf2f51b4861e3b987ed8d50b5321e775682ab001e7cb0a27e57ca
