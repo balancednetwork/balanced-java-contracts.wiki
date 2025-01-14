@@ -125,7 +125,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 ### Network ID
 - sui
 
-### Balanced Package IDs
+### Balanced Package IDs(Bnusd, Asset Manager and XCall Manager)
 - Latest Package ID: 0xede387fa2f3789f2e64d46744741d317b21f3022488d8f8ef850b3855ae37919 (Active)
                      0x52af654cd5f58aaf99638d71fd46896637abff823a9c6e152a297b9832a7ee72 (Active w/o cross_transfer_exact)
 - Original Package ID: 0x8e5eea2ec2d387432a423813107bd873dfb05c2ed22a9c8f61d55211b759560b (Events emitted)
@@ -151,7 +151,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 - bnUSD Admin Cap: 0x2d2db780954dadb1cd5dafe734d79bf546122b0e46bfa173740ffa2663a6820d
 - SUI Tokens: Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
 
-### Balanced Crosschain
+### Balanced Crosschain(Sicx and Baln)
 - Latest Package ID: 0x0420fdd0afe2f06f2ecac4395503565dcb6abaf4b5310298d4abe5f2667911ad (Active)
                      0x2bda1780dc59243386d205f1855cde689dbbb87003d71a2518832638589d48cf (Active w/o cross_transfer_exact)
 
