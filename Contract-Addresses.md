@@ -126,7 +126,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 - sui
 
 ### Balanced Package IDs(Bnusd, Asset Manager and XCall Manager)
-- Latest Package ID: 0xede387fa2f3789f2e64d46744741d317b21f3022488d8f8ef850b3855ae37919 (Active)
+- Latest Package ID: 0x64f781b9718f889c62f66ea934050de4b785f200ae8ac44e85efdd990150afe1 (Active)
                      0x52af654cd5f58aaf99638d71fd46896637abff823a9c6e152a297b9832a7ee72 (Active w/o cross_transfer_exact)
 - Original Package ID: 0x8e5eea2ec2d387432a423813107bd873dfb05c2ed22a9c8f61d55211b759560b (Events emitted)
 - Upgrade 1 Package ID: 0x7f27e41ab0c03c2e465ec3eaa55a40d4a9bb3370ac08f954bb8e6d7e236552e5
@@ -152,7 +152,7 @@ https://docs.liquidfinance.xyz/community-resources/archway-mainnet
 - SUI Tokens: Native -> 0000000000000000000000000000000000000000000000000000000000000002::sui::SUI
 
 ### Balanced Crosschain(Sicx and Baln)
-- Latest Package ID: 0x0420fdd0afe2f06f2ecac4395503565dcb6abaf4b5310298d4abe5f2667911ad (Active)
+- Latest Package ID: 0x5f759a134845f23cf898ae9eaaa9a39b38384a95f96e11ebaf656aafdc946322 (Active)
                      0x2bda1780dc59243386d205f1855cde689dbbb87003d71a2518832638589d48cf (Active w/o cross_transfer_exact)
 
 ### Sicx Crosschain Module
