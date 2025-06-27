@@ -28,6 +28,7 @@
 * "ICON BURN contract": cxdc30a0d3a1f131565c071272a20bc0b06fd4c17b,
 * "savings" cxd82fb5d3effecd8c9071a4bba3856ad7222c4b91
 * "trickler" cx9345f80d6c98357ccbb70392b14162199c2c5f66
+* "Pyth Provider": hxec4dfabdbaa192a3ceba843cfac6136481016041
 
 ## Archway
 * "Asset Manager": archway1sg2kgqjhj7vyu0x9tflx4ju9vjn2x6c7g39vx3tv9ethfg9d9zns6ajpja
